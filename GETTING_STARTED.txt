@@ -1,0 +1,40 @@
+CIFAKE AI IMAGE DETECTOR - QUICK START
+
+1. Extract this ZIP.
+
+2. Download the CIFAKE dataset:
+   https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images
+
+3. Rename the downloaded dataset:
+   cifake.zip
+
+4. Put cifake.zip inside the extracted cifake-ai-image-detector folder.
+
+5. Open Command Prompt in that folder and install the packages:
+   py -m pip install -r requirements.txt
+
+6. Start Jupyter:
+   py -m notebook
+
+7. Open:
+   cifake_ai_image_detector.ipynb
+
+8. Run the notebook's single code cell.
+
+GITHUB DESKTOP
+
+1. Extract this ZIP.
+2. Open GitHub Desktop.
+3. Select File > Add local repository.
+4. Select the extracted cifake-ai-image-detector folder.
+5. If GitHub Desktop says it is not a repository, choose:
+   "create a repository here."
+6. In Summary, enter:
+   Add CIFAKE AI image detector
+7. Click Commit to main.
+8. Click Publish repository.
+9. Uncheck "Keep this code private" if you want the repository public.
+10. Click Publish repository again.
+
+Do not add cifake.zip or cifake_data to the repository. They are excluded by
+.gitignore because the dataset is far too large for a normal GitHub upload.

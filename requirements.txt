@@ -1,0 +1,6 @@
+tensorflow==2.21.0
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
