@@ -2,17 +2,6 @@
 
 This project trains a convolutional neural network to classify images as real or AI-generated using the CIFAKE dataset.
 
-## Results
-
-- Test accuracy: **87.95%**
-- ROC-AUC: **0.9750**
-- AI-image precision: **81.70%**
-- AI-image recall: **97.83%**
-- AI-image F1 score: **89.04%**
-- AI-generated images detected: **9,783 out of 10,000**
-- AI-generated images missed: **217**
-- Real images incorrectly flagged as AI-generated: **2,192**
-
 ## Dataset
 
 CIFAKE contains 120,000 images:
@@ -60,6 +49,13 @@ The model has 93,377 trainable parameters.
 
 The notebook saves the trained model locally as `cifake_detector.keras`.
 
-## Important limitation
+## Results
 
-The model was trained on the specific real and synthetic images in CIFAKE. Its performance on phone photographs and images produced by newer generators may differ from its test-set performance.
+- Test accuracy: **87.95%**
+- ROC-AUC: **0.9750**
+- AI-image precision: **81.70%**
+- AI-image recall: **97.83%**
+- AI-image F1 score: **89.04%**
+- AI-generated images detected: **9,783 out of 10,000**
+- AI-generated images missed: **217**
+- Real images incorrectly flagged as AI-generated: **2,192**
